@@ -3,7 +3,11 @@
 All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [0.2.1] - 2026-12-07
+
+### Security
+- Pin the `minimatch` override to 11.0.10 (GHSA-3924-r96c-gp9w, matcher cache poisoning via `__proto__` option key). Dev-time dependency only; nothing is bundled.
+- Pin the `cross-spawn` override to 7.1.2 (GHSA-ghv9-86vm-4v8m and related Windows command/argument injection advisories in 7.0.x). Reached only through `eslint`; dev-time dependency only.
 
 ## [0.2.0] - 2026-11-16
 
